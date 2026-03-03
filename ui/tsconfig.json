@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "ES2020", // Or ESNext, depending on Vite template version
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"], // Or ESNext
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler", // Or "Node" in older templates
+    "allowImportingTsExtensions": true, // May be needed depending on setup
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    /* Path Aliases */
+    "baseUrl": ".", // Added for shadcn/ui
+    "paths": { // Added for shadcn/ui
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": ["src"], // Standard include path
+  "references": [{ "path": "./tsconfig.node.json" }] // Standard reference for Vite config types
+}
